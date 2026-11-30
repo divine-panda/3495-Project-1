@@ -6,7 +6,7 @@ async function authenticateToken(req, res, next) {
     const host = req.headers.host;
 
     // const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
-    const AUTH_SERVICE_URL = "http://auth_service:5001";
+    const AUTH_SERVICE_URL = process.env.AUTH_SERVICE_URL || "http://auth_service:5001";
     console.log(AUTH_SERVICE_URL);
 
     console.log("Authenticating user... Token received:", token);
