@@ -1,0 +1,62 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: show-results
+  namespace: project2
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: show-results
+  template:
+    metadata:
+      labels:
+        app: show-results
+    spec:
+      containers:
+        - name: show-results
+          image: acracit3495project2.azurecr.io/show-results:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 5004
+          env:
+            - name: PORT
+              value: "5004"
+            - name: MONGO_URI
+              value: mongodb://mongo-db:27017/data_analytics
+            - name: AUTH_SERVICE_URL
+              value: http://auth-service:5001
+            - name: ANALYTICS_SERVICE_URL
+              value: http://analytics-service:5003
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 5004
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 5004
+            initialDelaySeconds: 30
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: show-results
+  namespace: project2
+spec:
+  selector:
+    app: show-results
+  ports:
+    - port: 5004
+      targetPort: 5004
+  type: ClusterIP
