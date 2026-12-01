@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: show-results
-          image: acracit3495project2.azurecr.io/show-results:latest
+          image: us-west1-docker.pkg.dev/acit3495-project2-516403/acit3495-images/show-results:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 5004

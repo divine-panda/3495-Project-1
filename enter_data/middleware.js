@@ -5,6 +5,7 @@ async function authenticateToken(req, res, next) {
     // const AUTH_SERVICE_URL = "http://auth_service:5001";
     // const host = req.headers.host;
     // const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
+    const AUTH_PUBLIC_URL = process.env.AUTH_PUBLIC_URL || "http://136.69.168.157:5001";
     const AUTH_SERVICE_URL = process.env.AUTH_SERVICE_URL || "http://auth_service:5001";
     console.log(AUTH_SERVICE_URL);
 
@@ -12,7 +13,8 @@ async function authenticateToken(req, res, next) {
 
     if (!token) {
         console.log("No token found. Redirecting to login...");
-        return res.redirect(`${AUTH_SERVICE_URL}/login`);
+       return res.redirect(`${AUTH_PUBLIC_URL}/login`);
+      //  return res.redirect(`${AUTH_SERVICE_URL}/login`);
     }
 
     try {
