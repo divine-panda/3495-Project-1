@@ -58,9 +58,10 @@ const Analytics = mongoose.model('Analytics', AnalyticsSchema);
 // Function to verify JWT token
 async function verifyToken(req) {
     let token = req.cookies.access_token_cookie;  // Read from both cookies
-    const host = req.headers.host;
 
-    const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
+    // const host = req.headers.host;
+    // const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
+
     if (!token && req.headers.authorization) {
         token = req.headers.authorization.split(' ')[1];  // Fallback to Authorization header
     }
@@ -73,7 +74,11 @@ async function verifyToken(req) {
     }
 
     try {
-        const response = await axios.get(AUTH_SERVICE_URL, { headers: { Authorization: `Bearer ${token}` } });
+        // const response = await axios.get(AUTH_SERVICE_URL, { headers: { Authorization: `Bearer ${token}` } });
+        const response = await axios.get(`${AUTH_SERVICE_URL}/protected`, {
+            headers: { Authorization: `Bearer ${token}` }
+        });
+
         console.log("Token verification success:", response.data);
         return response.data;
     } catch (error) {
@@ -97,11 +102,11 @@ app.get("/", async (req, res) => {
         return res.status(401).json({ error: "Access token missing" });
     }
 
-    const host = req.headers.host;
-
-    const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
+    // const host = req.headers.host;
+    // const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
 
     // const url = `http://${host.replace(/:\d+$/, '')}:${5003}/compute_analytics`;
+
     const url =
     `${process.env.ANALYTICS_SERVICE_URL || "http://analytics_service:5003"}/compute_analytics`;
     
@@ -133,12 +138,13 @@ app.get("/", async (req, res) => {
 
 app.get('/results', async (req, res) => {
 
-    const host = req.headers.host;
+    // const host = req.headers.host;
+    // const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
 
-    const AUTH_SERVICE_URL = `http://${host.replace(/:\d+$/, '')}:${5001}`;
-
-    const url = `http://${host.replace(/:\d+$/, '')}:${5003}/compute_analytics`;
+    // const url = `http://${host.replace(/:\d+$/, '')}:${5003}/compute_analytics`;
     // const url = process.env.ANALYTICS_SERVICE_URL || 'http://analytics_service:5003/compute_analytics';
+    const url =
+    `${process.env.ANALYTICS_SERVICE_URL || "http://analytics_service:5003"}/compute_analytics`;
 
     // Send a GET request to the analytics service
     try {
