@@ -1,0 +1,611 @@
+2026-12-02 04:45:12
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:45:23
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:45:33
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           61Mi            
+enter-data-d6cc56b79-slr5j           2m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               20m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:45:43
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           61Mi            
+enter-data-d6cc56b79-slr5j           2m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               20m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:45:54
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           61Mi            
+enter-data-d6cc56b79-slr5j           2m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               20m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:46:04
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        28m          62Mi            
+enter-data-d6cc56b79-slr5j           3m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:46:15
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        28m          62Mi            
+enter-data-d6cc56b79-slr5j           3m           35Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          371Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:46:25
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   12m          71Mi            
+auth-service-656c6cf89b-qf7x4        195m         62Mi            
+enter-data-d6cc56b79-slr5j           372m         38Mi            
+haproxy-566b5cdc45-8dh6x             61m          75Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               118m         372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:46:36
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   12m          71Mi            
+auth-service-656c6cf89b-qf7x4        195m         62Mi            
+enter-data-d6cc56b79-slr5j           372m         38Mi            
+haproxy-566b5cdc45-8dh6x             61m          75Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               118m         372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:46:46
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   12m          71Mi            
+auth-service-656c6cf89b-qf7x4        195m         62Mi            
+enter-data-d6cc56b79-slr5j           372m         38Mi            
+haproxy-566b5cdc45-8dh6x             61m          75Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               118m         372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:46:57
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   11m          71Mi            
+auth-service-656c6cf89b-qf7x4        133m         62Mi            
+enter-data-d6cc56b79-slr5j           321m         38Mi            
+haproxy-566b5cdc45-8dh6x             60m          75Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               73m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:47:07
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   11m          71Mi            
+auth-service-656c6cf89b-qf7x4        133m         62Mi            
+enter-data-d6cc56b79-slr5j           321m         38Mi            
+haproxy-566b5cdc45-8dh6x             60m          75Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               73m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:47:18
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   11m          71Mi            
+auth-service-656c6cf89b-qf7x4        133m         62Mi            
+enter-data-d6cc56b79-slr5j           321m         38Mi            
+haproxy-566b5cdc45-8dh6x             60m          75Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               73m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:47:28
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               22m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:47:39
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               22m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:47:49
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               22m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:47:59
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               18m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:48:10
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               18m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:48:20
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               18m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:48:30
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               20m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:48:41
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               20m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:48:51
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               20m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:49:01
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   8m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:49:12
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   8m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:49:22
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   8m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               9m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:49:33
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               22m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:49:43
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               22m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:49:53
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               22m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:50:04
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        9m           45Mi            
+--------------------------------
+2026-12-02 04:50:14
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        9m           45Mi            
+--------------------------------
+2026-12-02 04:50:24
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        9m           45Mi            
+--------------------------------
+2026-12-02 04:50:35
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:50:45
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:50:55
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:51:06
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:51:16
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:51:27
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   10m          71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:51:37
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   10m          71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:51:47
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   10m          71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:51:58
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:52:08
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:52:19
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:52:29
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:52:39
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:52:50
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           2m           36Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               19m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:53:00
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
+2026-12-02 04:53:10
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+auth-service   1/1     1            1           23h
+enter-data     1/1     1            1           23h
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-7496b78955-6frks   9m           71Mi            
+auth-service-656c6cf89b-qf7x4        6m           62Mi            
+enter-data-d6cc56b79-slr5j           3m           37Mi            
+haproxy-566b5cdc45-8dh6x             1m           74Mi            
+mongo-587c9cc54c-mbtdx               8m           76Mi            
+mysql-6d5cd48796-mw8jl               21m          372Mi           
+show-results-578cdb4fc8-lbgzh        1m           45Mi            
+--------------------------------
