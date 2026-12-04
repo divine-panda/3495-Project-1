@@ -1,3 +1,276 @@
+# Project 2
+
+## Overview
+
+This project extends the microservices application developed for **ACIT 3495 Project 1** by deploying it to Google Kubernetes Engine (GKE).
+
+The main goal of Project 2 was to containerize and deploy the existing microservices application to a Kubernetes cluster, configure internal and external communication, implement resource management and health checks, and demonstrate horizontal scaling using Kubernetes Horizontal Pod Autoscaling (HPA).
+
+The project also includes load testing to evaluate application performance under different workloads and compare fixed replica configurations against HPA-enabled configurations.
+
+### Reuse of Project 1
+
+This repository was originally created for Project 1 and was reused as the foundation for Project 2. The existing application source code and microservice functionality were retained, while the repository was extended with Kubernetes manifests, GKE deployment configuration, HPA resources, and load-testing scripts.
+
+## Architecture Overview
+
+The application consists of the following components:
+
+| Component | Description |
+|---|---|
+| Auth Service | Handles user registration, login, and authentication using JWT. |
+| Enter Data Service | Accepts user height submissions. |
+| Analytics Service | Processes and calculates analytics using stored data. |
+| Show Results Service | Retrieves and displays application results. |
+| MySQL | Stores user and height information. |
+| MongoDB | Stores analytics data. |
+| HAProxy | Provides external access and routes requests to the application services. |
+
+The application is deployed to a Google Kubernetes Engine cluster in the `project2` namespace.
+
+Application services communicate internally through Kubernetes Services. HAProxy provides external access to the application.
+
+## Cloud Environment
+
+The project was deployed using the following GCP configuration:
+
+- **Cloud Platform:** Google Cloud Platform
+- **Kubernetes Service:** Google Kubernetes Engine (GKE)
+- **Project ID:** `acit3495-project2-516403`
+- **Cluster Name:** `acit3495-cluster`
+- **Zone:** `us-west1-a`
+- **Namespace:** `project2`
+- **Machine Type:** `e2-standard-2`
+- **Container Registry:** Google Artifact Registry
+
+## Kubernetes Deployment
+
+### Prerequisites
+
+Before deploying the application, ensure the following tools are installed and configured:
+
+- Google Cloud CLI (`gcloud`)
+- `kubectl`
+- Docker
+- Access to the GCP project and Artifact Registry
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/divine-panda/3495-Project-1.git
+cd 3495-Project-1
+```
+
+### 2. Connect to the GKE Cluster
+
+Authenticate with Google Cloud and retrieve the cluster credentials:
+
+```bash
+gcloud auth login
+
+gcloud config set project acit3495-project2-516403
+
+gcloud container clusters get-credentials acit3495-cluster \
+  --zone us-west1-a \
+  --project acit3495-project2-516403
+```
+
+Verify the connection:
+
+```bash
+kubectl get nodes
+```
+
+### 3. Apply the Kubernetes Manifests
+
+The Kubernetes configuration files are located in the `kubernetes/` directory.
+
+Apply the namespace and application resources using the appropriate manifest files:
+
+```bash
+kubectl apply -f <path-to-main-kubernetes-manifests>
+```
+
+The deployment includes:
+
+- Kubernetes Deployments
+- Kubernetes Services
+- PersistentVolumeClaims for MySQL and MongoDB
+- Resource requests and limits
+- Readiness and liveness probes
+- HAProxy external access
+- Horizontal Pod Autoscalers
+
+**Note:** Apply the main deployment manifests, not the files inside `fixed-scale-testing/`. That folder contains supporting files for the fixed-replica comparison tests.
+
+### 4. Verify the Deployment
+
+Check the pods:
+
+```bash
+kubectl get pods -n project2
+```
+
+Check the deployments:
+
+```bash
+kubectl get deployments -n project2
+```
+
+Check the services:
+
+```bash
+kubectl get services -n project2
+```
+
+Check persistent storage:
+
+```bash
+kubectl get pvc -n project2
+```
+
+Check the Horizontal Pod Autoscalers:
+
+```bash
+kubectl get hpa -n project2
+```
+
+Wait until the application pods are ready before testing the application.
+
+## Accessing the Application
+
+HAProxy provides external access to the application.
+
+Retrieve the external IP address:
+
+```bash
+kubectl get svc -n project2
+```
+
+Look for the external IP assigned to the HAProxy service.
+
+The application endpoints are exposed through the following ports:
+
+| Service | Port |
+|---|---|
+| Authentication | 5001 |
+| Enter Data | 5002 |
+| Show Results | 5004 |
+
+For example, the authentication endpoint can be accessed at:
+
+```text
+http://<EXTERNAL-IP>:5001
+```
+
+The Enter Data and Show Results services are accessible through their respective ports.
+
+## Load Testing
+
+The repository includes a Python load-testing script named `load_test.py`.
+
+The script sends requests through HAProxy to test the authentication and data submission workflow.
+
+The default configuration is:
+
+- **Requests:** 100
+- **Workers:** 10
+- **Authentication URL:** `http://136.69.174.216:5001`
+- **Enter Data URL:** `http://136.69.174.216:5002`
+
+Run the script from the repository directory:
+
+```bash
+python load_test.py
+```
+
+The script supports configurable workloads through environment variables:
+
+```bash
+LOAD_TEST_REQUESTS=200 LOAD_TEST_WORKERS=20 python load_test.py
+```
+
+The test results include:
+
+- Successful and failed transactions
+- Total test duration
+- Transactions per second
+- Average response time
+- Median response time
+- 95th percentile response time
+
+The script can be used to test different workload sizes and observe how the application responds.
+
+## Inspecting Horizontal Pod Autoscaling
+
+The application uses Kubernetes Horizontal Pod Autoscalers to scale selected microservices based on CPU utilization.
+
+The configured HPA settings are:
+
+- **Target CPU Utilization:** 60%
+- **Minimum Replicas:** 1
+- **Maximum Replicas:** 3
+
+View the HPA status:
+
+```bash
+kubectl get hpa -n project2
+```
+
+View detailed information about an HPA:
+
+```bash
+kubectl describe hpa auth-service -n project2
+```
+
+Watch the HPA and replica counts while running a load test:
+
+```bash
+kubectl get hpa -n project2 --watch
+```
+
+In another terminal, monitor the pods:
+
+```bash
+kubectl get pods -n project2 --watch
+```
+
+These commands allow you to observe scale-out and scale-in behaviour as workload demand changes.
+
+## Project 2 Testing
+
+The project includes load-testing scenarios with different request volumes and worker counts.
+
+It also includes a comparison between:
+
+- **Fixed Replicas:** Authentication and Enter Data services run with a fixed replica count.
+- **HPA Enabled:** Authentication and Enter Data services can automatically scale between 1 and 3 replicas based on CPU utilization.
+
+The comparison evaluates transaction success, throughput, response times, CPU utilization, and replica changes.
+
+## Repository Structure
+
+The repository contains the original application source code along with the additional Project 2 deployment and testing files.
+
+```text
+3495-Project-1/
+├── kubernetes/
+│   ├── ... Kubernetes deployment and service manifests
+│   └── fixed-scale-testing/
+│       └── ... Fixed-replica comparison files
+├── load_test.py
+├── ... Application microservices
+└── README.md
+```
+
+## Conclusion
+
+Project 2 demonstrates how an existing microservices application can be deployed and managed using Kubernetes on GKE.
+
+The implementation includes service communication, persistent storage, resource management, health probes, external access through HAProxy, and horizontal pod autoscaling.
+
+Load testing was used to evaluate the application under different workloads and compare the behaviour of fixed replicas and HPA-enabled deployments.
+
 # 3495 - Project 1
 
 ### Basic Data Collection and Analytics System
